@@ -32,7 +32,7 @@
 const aarizMehdi = {
     fullName: "Aariz Mehdi",
     title: "Full Stack Engineer & AI Specialist",
-    yearsOfExperience: 4,
+    yearsOfExperience: 5,
     location: "🌍 Building globally, thinking locally",
     
     currentlyWorking: [
