@@ -128,11 +128,8 @@ const aarizMehdi = {
 
 <table>
 <tr>
-<td width="50%" align="center">
+<td width="50%" align="center"  colspan="2">
 <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=aarizmehdi&show_icons=true&theme=react&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=FFFFFF&include_all_commits=true&count_private=true" alt="GitHub Stats" width="100%"/>
-</td>
-<td width="50%" align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=aarizmehdi&theme=react&hide_border=true&background=0D1117&stroke=00D9FF&ring=00D9FF&fire=FF6B6B&currStreakLabel=00D9FF" alt="GitHub Streak" width="100%"/>
 </td>
 </tr>
 <tr>
