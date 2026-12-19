@@ -187,7 +187,7 @@ Full archive of 17 systems: [aarizm.dev/work](https://www.aarizm.dev/work)
 <div align="center">
 
 ### AI Systems
-<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,opencv" alt="AI" />
+<img src="https://skillicons.dev/icons?i=python,pytorch" alt="AI" />
 
 RAG · Agentic AI · MCP · Context Engineering · LLM Evaluation · Vector Search · GraphRAG
 
@@ -198,15 +198,29 @@ RAG · Agentic AI · MCP · Context Engineering · LLM Evaluation · Vector Sear
 <img src="https://img.shields.io/badge/Google%20Colab-101014?style=flat-square&logo=googlecolab&logoColor=white" alt="Colab" />
 <img src="https://img.shields.io/badge/GPU%20Workloads-184BAF?style=flat-square&logo=nvidia&logoColor=white" alt="GPU" />
 <img src="https://img.shields.io/badge/Antigravity%20IDE-101014?style=flat-square" alt="Antigravity" />
+<img src="https://img.shields.io/badge/Gemini-184BAF?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
+<img src="https://img.shields.io/badge/Hugging%20Face-101014?style=flat-square&logo=huggingface&logoColor=white" alt="Hugging Face" />
+<img src="https://img.shields.io/badge/LangChain-184BAF?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
+<img src="https://img.shields.io/badge/Pinecone-101014?style=flat-square" alt="Pinecone" />
+<img src="https://img.shields.io/badge/Whisper-184BAF?style=flat-square&logo=openai&logoColor=white" alt="Whisper" />
+<img src="https://img.shields.io/badge/OpenRouter-101014?style=flat-square" alt="OpenRouter" />
 
 ### Product Engineering
-<img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,express,tailwind,vite" alt="Product" />
+<img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,express,tailwind,vite,fastapi" alt="Product" />
+
+<img src="https://img.shields.io/badge/GSAP-101014?style=flat-square&logo=greensock&logoColor=white" alt="GSAP" />
+<img src="https://img.shields.io/badge/Framer%20Motion-184BAF?style=flat-square&logo=framer&logoColor=white" alt="Framer Motion" />
+<img src="https://img.shields.io/badge/Three.js-101014?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
+<img src="https://img.shields.io/badge/Capacitor-184BAF?style=flat-square&logo=capacitor&logoColor=white" alt="Capacitor" />
 
 ### Data and Cloud
-<img src="https://skillicons.dev/icons?i=postgres,firebase,supabase,redis,vercel,docker,git,github" alt="Data" />
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,firebase,supabase,redis,vercel,docker,git,github" alt="Data" />
+
+<img src="https://img.shields.io/badge/ChromaDB-101014?style=flat-square" alt="ChromaDB" />
+<img src="https://img.shields.io/badge/FFmpeg-184BAF?style=flat-square&logo=ffmpeg&logoColor=white" alt="FFmpeg" />
 
 ### Design
-<img src="https://skillicons.dev/icons?i=figma,ai,ps,ae" alt="Design" />
+<!-- Figma / Illustrator / Photoshop / After Effects icons held until Aariz confirms he uses them -->
 
 Product Design · UI/UX · Motion · Design Systems · Editorial Typography
 
