@@ -134,13 +134,50 @@ Full archive of 17 systems: [aarizm.dev/work](https://www.aarizm.dev/work)
 
 ## Experience
 
-| Role | Where | What |
-| --- | --- | --- |
-| **Tech Lead (AI)** | Saylani IT | Directing AI architecture, technical strategy, and end-to-end delivery. Setting engineering standards and leading AI knowledge-sharing. |
-| **AI Engineer** | Emerging Edge School of Technology | Re-engineered the institute chatbot: near-instant streaming, lower cost, rate limiting, token governance, claymorphism conversational UI. |
-| **Startup Mentor** | Arfa Karim Fellowship Program | Mentoring Agentic AI and e-commerce builders on product thinking and launch-ready systems. |
-| **Guest Speaker** | EEST, CUSIT | "The AI Advantage" and practical AI systems for students and builders. |
-| **Galactic Problem Solver** | NASA Space Apps | PyroZero, spacecraft fire research with cited GraphRAG answers. |
+<table>
+<tr>
+<td width="90" align="center"><img src="https://www.aarizm.dev/logos/sit-logo.png" height="34" alt="Saylani IT" /></td>
+<td><strong>Tech Lead (AI)</strong> · Saylani IT<br/>Directing AI architecture, technical strategy, and end-to-end delivery. Setting engineering standards and leading AI knowledge-sharing.</td>
+</tr>
+<tr>
+<td align="center"><img src="https://www.aarizm.dev/logos/eest.png" height="34" alt="EEST" /></td>
+<td><strong>AI Engineer</strong> · Emerging Edge School of Technology<br/>Re-engineered the institute chatbot: near-instant streaming, lower cost, rate limiting, token governance, claymorphism conversational UI. Guest speaker, "The AI Advantage".</td>
+</tr>
+<tr>
+<td align="center"><img src="https://www.aarizm.dev/logos/arfa.png" height="34" alt="Arfa Karim Fellowship" /></td>
+<td><strong>Startup Mentor</strong> · Arfa Karim Fellowship Program<br/>Mentoring Agentic AI and e-commerce builders on product thinking and launch-ready systems.</td>
+</tr>
+<tr>
+<td align="center"><img src="https://www.aarizm.dev/logos/nasa.png" height="34" alt="NASA Space Apps" /></td>
+<td><strong>Galactic Problem Solver</strong> · NASA Space Apps<br/>PyroZero, spacecraft fire research with cited GraphRAG answers.</td>
+</tr>
+</table>
+
+---
+
+## Certifications
+
+| Certification | Issued by |
+| --- | --- |
+| Galactic Problem Solver, NASA Space Apps 2026 | NASA |
+| Saylani BootCamp Batch-1 | Saylani Mass IT Training |
+| Artificial Intelligence Using Python | DigiSkills |
+| Web and Mobile App Development, Batch-4 | Saylani Mass IT Training |
+
+---
+
+## Trophies
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/NASA%20Space%20Apps-Galactic%20Problem%20Solver-184BAF?style=for-the-badge" alt="NASA" />
+<img src="https://img.shields.io/badge/GitHub-Pull%20Shark%20x2-101014?style=for-the-badge&logo=github&logoColor=white" alt="Pull Shark" />
+<img src="https://img.shields.io/badge/Systems-50%20Built-184BAF?style=for-the-badge" alt="50 systems" />
+<img src="https://img.shields.io/badge/Open%20Source-PainForge%20%7C%20PyroZero-101014?style=for-the-badge" alt="Open source" />
+<img src="https://img.shields.io/badge/Mentor-Arfa%20Karim%20Fellowship-184BAF?style=for-the-badge" alt="Mentor" />
+<img src="https://img.shields.io/badge/Guest%20Speaker-EEST%20%7C%20CUSIT-101014?style=for-the-badge" alt="Speaker" />
+
+</div>
 
 ---
 
