@@ -163,6 +163,7 @@ Full archive of 17 systems: [aarizm.dev/work](https://www.aarizm.dev/work)
 | Saylani BootCamp Batch-1 | Saylani Mass IT Training |
 | Artificial Intelligence Using Python | DigiSkills |
 | Web and Mobile App Development, Batch-4 | Saylani Mass IT Training |
+| GitHub Certification | GitHub |
 
 ---
 
@@ -190,6 +191,14 @@ Full archive of 17 systems: [aarizm.dev/work](https://www.aarizm.dev/work)
 
 RAG · Agentic AI · MCP · Context Engineering · LLM Evaluation · Vector Search · GraphRAG
 
+<img src="https://img.shields.io/badge/ChatGPT-101014?style=flat-square&logo=openai&logoColor=white" alt="ChatGPT" />
+<img src="https://img.shields.io/badge/Claude-184BAF?style=flat-square&logo=anthropic&logoColor=white" alt="Claude" />
+<img src="https://img.shields.io/badge/DeepSeek-101014?style=flat-square" alt="DeepSeek" />
+<img src="https://img.shields.io/badge/ElevenLabs-184BAF?style=flat-square" alt="ElevenLabs" />
+<img src="https://img.shields.io/badge/Google%20Colab-101014?style=flat-square&logo=googlecolab&logoColor=white" alt="Colab" />
+<img src="https://img.shields.io/badge/GPU%20Workloads-184BAF?style=flat-square&logo=nvidia&logoColor=white" alt="GPU" />
+<img src="https://img.shields.io/badge/Antigravity%20IDE-101014?style=flat-square" alt="Antigravity" />
+
 ### Product Engineering
 <img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,express,tailwind,vite" alt="Product" />
 
@@ -200,6 +209,10 @@ RAG · Agentic AI · MCP · Context Engineering · LLM Evaluation · Vector Sear
 <img src="https://skillicons.dev/icons?i=figma,ai,ps,ae" alt="Design" />
 
 Product Design · UI/UX · Motion · Design Systems · Editorial Typography
+
+<img src="https://img.shields.io/badge/Canva-184BAF?style=flat-square&logo=canva&logoColor=white" alt="Canva" />
+<img src="https://img.shields.io/badge/CapCut-101014?style=flat-square" alt="CapCut" />
+<img src="https://img.shields.io/badge/Video%20Editing-184BAF?style=flat-square" alt="Video Editing" />
 
 </div>
 
