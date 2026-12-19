@@ -2,11 +2,12 @@
 
 <img src="https://www.aarizm.dev/og-image.png" width="100%" alt="Aariz Mehdi — I build AI products" />
 
-### Tech Lead (AI) @ Saylani IT · Software & AI Engineer
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3200&pause=900&color=184BAF&center=true&vCenter=true&width=900&height=60&lines=Tech+Lead+(AI)+%40+Saylani+IT;Software+%26+AI+Engineer;50+Systems+Built+Since+November+2022;Open+Source+Builder)](https://git.io/typing-svg)
 
-Building since November 2022. 50 systems across AI products, SaaS, and design.
-I operate at the intersection of AI systems and digital artistry.
-Great engineering is invisible. The product should feel obvious.
+<img src="https://img.shields.io/badge/Role-Tech%20Lead%20(AI)-184BAF?style=for-the-badge" alt="Role" />
+<img src="https://img.shields.io/badge/Experience-Since%20Nov%202022-101014?style=for-the-badge" alt="Experience" />
+<img src="https://img.shields.io/badge/Systems-50%20Built-184BAF?style=for-the-badge" alt="Systems" />
+<img src="https://img.shields.io/badge/Focus-AI%20Products%20%7C%20SaaS%20%7C%20Design-101014?style=for-the-badge" alt="Focus" />
 
 [**aarizm.dev**](https://www.aarizm.dev) · [**LinkedIn**](https://www.linkedin.com/in/aarizmehdimir) · [**Book a 20-min call**](https://cal.com/aariz-mehdi/intro-call)
 
@@ -14,7 +15,40 @@ Great engineering is invisible. The product should feel obvious.
 
 ---
 
+## About Me
+
+```javascript
+const aarizMehdi = {
+  role: "Tech Lead (AI) @ Saylani IT",
+  title: "Software & AI Engineer",
+  buildingSince: "November 2022",
+  systemsBuilt: 50,
+  location: "Peshawar, Pakistan",
+
+  currentlyBuilding: [
+    "Enterprise AI platforms with evidence-grounded answers",
+    "Multi-tenant SaaS products with RBAC and audit logs",
+    "Open source tools developers actually use",
+  ],
+
+  expertise: {
+    ai: ["RAG", "Agentic AI", "MCP", "Context Engineering", "LLM Systems"],
+    product: ["TypeScript", "React", "Next.js", "Node.js", "Python"],
+    data: ["PostgreSQL", "Firebase", "Supabase", "Vector Search"],
+    design: ["Product Design", "UI/UX", "Motion", "Design Systems"],
+  },
+
+  principle: "Answers carry their source, or they do not ship.",
+};
+```
+
+I operate at the intersection of AI systems and digital artistry. Great engineering is invisible. The product should feel obvious. I mentor builders at the Arfa Karim Fellowship Program and speak at Emerging Edge School of Technology and CUSIT.
+
+---
+
 ## Open Source
+
+I build in the open. These are the projects you can read, fork, and run today.
 
 <table>
 <tr>
@@ -40,6 +74,10 @@ NASA fire research, searchable. Spacecraft combustion evidence, partial-gravity 
 </td>
 </tr>
 </table>
+
+More open source is on the way. Star the repos to follow along.
+
+---
 
 ## Selected Systems
 
@@ -94,21 +132,54 @@ Full archive of 17 systems: [aarizm.dev/work](https://www.aarizm.dev/work)
 
 ---
 
-## How I Work
+## Experience
 
-**AI systems** — RAG with evidence, agentic workflows, MCP, context engineering. Answers carry their source or they do not ship.
-
-**Product engineering** — TypeScript, React, Next.js, Node.js, Python, Firebase, PostgreSQL. Multi-tenant SaaS, RBAC, audit logs, PWA.
-
-**Design** — Product design and UI/UX with editorial hierarchy, color theory, and motion that respects performance.
+| Role | Where | What |
+| --- | --- | --- |
+| **Tech Lead (AI)** | Saylani IT | Directing AI architecture, technical strategy, and end-to-end delivery. Setting engineering standards and leading AI knowledge-sharing. |
+| **AI Engineer** | Emerging Edge School of Technology | Re-engineered the institute chatbot: near-instant streaming, lower cost, rate limiting, token governance, claymorphism conversational UI. |
+| **Startup Mentor** | Arfa Karim Fellowship Program | Mentoring Agentic AI and e-commerce builders on product thinking and launch-ready systems. |
+| **Guest Speaker** | EEST, CUSIT | "The AI Advantage" and practical AI systems for students and builders. |
+| **Galactic Problem Solver** | NASA Space Apps | PyroZero, spacecraft fire research with cited GraphRAG answers. |
 
 ---
 
-## Beyond Code
+## Technology Stack
 
-- Startup mentor, Arfa Karim Fellowship Program
-- Guest speaker, Emerging Edge School of Technology and CUSIT
-- NASA Space Apps, Galactic Problem Solver
+<div align="center">
+
+### AI Systems
+<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,opencv" alt="AI" />
+
+RAG · Agentic AI · MCP · Context Engineering · LLM Evaluation · Vector Search · GraphRAG
+
+### Product Engineering
+<img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,express,tailwind,vite" alt="Product" />
+
+### Data and Cloud
+<img src="https://skillicons.dev/icons?i=postgres,firebase,supabase,redis,vercel,docker,git,github" alt="Data" />
+
+### Design
+<img src="https://skillicons.dev/icons?i=figma,ai,ps,ae" alt="Design" />
+
+Product Design · UI/UX · Motion · Design Systems · Editorial Typography
+
+</div>
+
+---
+
+## GitHub Analytics
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=aarizmehdi&show_icons=true&hide_border=true&bg_color=F4F1EA&title_color=184BAF&icon_color=184BAF&text_color=101014&include_all_commits=true&count_private=true" alt="GitHub Stats" width="49%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aarizmehdi&layout=compact&hide_border=true&bg_color=F4F1EA&title_color=184BAF&text_color=101014&langs_count=8" alt="Top Languages" width="49%" />
+
+<img src="https://streak-stats.demolab.com/?user=aarizmehdi&hide_border=true&background=F4F1EA&ring=184BAF&fire=184BAF&currStreakLabel=184BAF&sideLabels=101014&currStreakNum=101014&sideNums=101014&dates=555555" alt="GitHub Streak" width="70%" />
+
+</div>
+
+---
 
 <div align="center">
 
@@ -117,5 +188,7 @@ Full archive of 17 systems: [aarizm.dev/work](https://www.aarizm.dev/work)
 [**Book a call**](https://cal.com/aariz-mehdi/intro-call) · [**Portfolio**](https://www.aarizm.dev) · [**LinkedIn**](https://www.linkedin.com/in/aarizmehdimir)
 
 <sub>Peshawar, Pakistan · Building in public</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=184BAF&height=110&section=footer" width="100%" alt="" />
 
 </div>
