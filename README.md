@@ -148,7 +148,7 @@ Full archive of 17 systems: [aarizm.dev/work](https://www.aarizm.dev/work)
 <td><strong>Startup Mentor</strong> · Arfa Karim Fellowship Program<br/>Mentoring Agentic AI and e-commerce builders on product thinking and launch-ready systems.</td>
 </tr>
 <tr>
-<td align="center"><img src="https://www.aarizm.dev/logos/nasa.png" height="34" alt="NASA Space Apps" /></td>
+<td align="center"><img src="https://www.aarizm.dev/logos/nasa.svg" height="34" alt="NASA Space Apps" /></td>
 <td><strong>Galactic Problem Solver</strong> · NASA Space Apps<br/>PyroZero, spacecraft fire research with cited GraphRAG answers.</td>
 </tr>
 </table>
